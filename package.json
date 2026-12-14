@@ -1,0 +1,8 @@
+{
+  "name": "moonpool-angler",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Moonpool Angler — a dusk-cove fishing game for the browser",
+  "license": "MIT"
+}
